@@ -49,4 +49,4 @@ export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 PATH="$JAVA_HOME/bin:$PATH"
 
 ## Licence
 
-AGPL-3.0-or-later. Copyright 2026 Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright 2026 Chunkworks.
